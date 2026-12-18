@@ -1,0 +1,26 @@
+show_id,type,title,director,cast,country,release_year,rating,duration,listed_in,description
+1,TV Show,Stranger Things,The Duffer Brothers,Millie Bobby Brown,USA,2016,TV-14,4 Seasons,Sci-Fi Mystery,Friends discover supernatural secrets in a small town
+2,TV Show,Dark,Baran bo Odar,Louis Hofmann,Germany,2017,TV-MA,3 Seasons,Sci-Fi Thriller,Four families uncover a time travel mystery
+3,TV Show,Wednesday,Tim Burton,Jenna Ortega,USA,2022,TV-14,1 Season,Fantasy Mystery,A girl with psychic powers investigates strange mysteries
+4,TV Show,The Witcher,Lauren Schmidt,Henry Cavill,USA,2019,TV-MA,3 Seasons,Fantasy Action,A monster hunter fights supernatural creatures
+5,TV Show,Money Heist,Alex Pina,Alvaro Morte,Spain,2017,TV-MA,5 Seasons,Crime Thriller,A criminal mastermind plans a major bank robbery
+6,TV Show,Breaking Bad,Vince Gilligan,Bryan Cranston,USA,2008,TV-MA,5 Seasons,Crime Drama,A chemistry teacher becomes involved in drug production
+7,TV Show,The Crown,Peter Morgan,Claire Foy,UK,2016,TV-MA,6 Seasons,Historical Drama,The life of a queen and the British royal family
+8,TV Show,Lucifer,Tom Kapinos,Tom Ellis,USA,2016,TV-14,6 Seasons,Fantasy Crime,The devil helps a detective solve criminal cases
+9,TV Show,Squid Game,Hwang Dong-hyuk,Lee Jung-jae,South Korea,2021,TV-MA,1 Season,Survival Thriller,People compete in deadly games to win a cash prize
+10,TV Show,All of Us Are Dead,Lee Jae-kyoo,Park Ji-hu,South Korea,2022,TV-MA,1 Season,Horror Thriller,Students fight to survive a zombie outbreak at school
+11,Movie,Inception,Christopher Nolan,Leonardo DiCaprio,USA,2010,PG-13,148 min,Sci-Fi Thriller,A thief enters dreams to steal and plant ideas
+12,Movie,Interstellar,Christopher Nolan,Matthew McConaughey,USA,2014,PG-13,169 min,Sci-Fi Adventure,A team travels through space to find a new home for humanity
+13,Movie,The Dark Knight,Christopher Nolan,Christian Bale,USA,2008,PG-13,152 min,Action Crime,Batman fights the Joker to protect Gotham City
+14,Movie,Avatar,James Cameron,Sam Worthington,USA,2009,PG-13,162 min,Sci-Fi Adventure,A marine explores an alien world called Pandora
+15,Movie,Titanic,James Cameron,Leonardo DiCaprio,USA,1997,PG-13,195 min,Romance Drama,A young couple fall in love aboard a famous ship
+16,Movie,The Matrix,Lana Wachowski,Keanu Reeves,USA,1999,R,136 min,Sci-Fi Action,A hacker discovers that reality is a computer simulation
+17,Movie,Avengers Endgame,Anthony Russo,Robert Downey Jr.,USA,2019,PG-13,181 min,Action Adventure,Superheroes unite to save the universe
+18,Movie,Jurassic Park,Steven Spielberg,Sam Neill,USA,1993,PG-13,127 min,Sci-Fi Adventure,Scientists create a dinosaur theme park that goes wrong
+19,Movie,The Conjuring,James Wan,Vera Farmiga,USA,2013,R,112 min,Horror Mystery,Paranormal investigators help a haunted family
+20,Movie,Finding Nemo,Andrew Stanton,Albert Brooks,USA,2003,G,100 min,Animation Adventure,A clownfish searches for his missing son
+21,Movie,Toy Story,John Lasseter,Tom Hanks,USA,1995,G,81 min,Animation Comedy,Toys come alive when humans are not around
+22,Movie,The Notebook,Nick Cassavetes,Ryan Gosling,USA,2004,PG-13,123 min,Romance Drama,A couple experience a lasting love story
+23,Movie,John Wick,Chad Stahelski,Keanu Reeves,USA,2014,R,101 min,Action Thriller,A retired assassin returns to the criminal underworld
+24,Movie,Parasite,Bong Joon-ho,Song Kang-ho,South Korea,2019,R,132 min,Thriller Drama,A poor family becomes involved with a wealthy household
+25,Movie,3 Idiots,Rajkumar Hirani,Aamir Khan,India,2009,PG,170 min,Comedy Drama,Three engineering students challenge the education system
